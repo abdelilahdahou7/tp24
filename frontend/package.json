@@ -1,0 +1,11 @@
+{
+    "name": "smart-home-frontend",
+    "version": "0.0.0",
+    "scripts": {
+        "ng": "ng",
+        "start": "ng serve",
+        "build": "mkdir -p dist/frontend && cp src/index.html dist/frontend/index.html",
+        "test": "echo \"Error: no test specified\" && exit 0"
+    },
+    "private": true
+}
